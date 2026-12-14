@@ -1,15 +1,15 @@
 # Multi-Department DHCP Server Configuration using Cisco Packet Tracer
 
 
-📌 Project Overview
+## 📌 Project Overview
 
 This project simulates a dual-department enterprise network (IT Department and HR Department) using Cisco Packet Tracer. A centralized DHCP Server located in the IT Department dynamically assigns IPv4 addresses to client workstations across both networks.
 Because routers block broadcast traffic (such as DHCP Discover messages) between separate networks by default, an ip helper-address (DHCP Relay Agent) is configured on the router interface serving the HR Department to forward DHCP requests to the centralized server.
 
-# 🖼️ Network Topology
+## 🖼️ Network Topology
 ![Network Topology](Network%20Topology.png)
 
- ## 🛠️ Network Architecture & Devices
+## 🛠️ Network Architecture & Devices
 
 • 1x Router: Interconnects the IT (192.168.10.0/24) and HR (192.168.20.0/24) department networks, acts as the default gateway for both subnets, and serves as a DHCP relay agent.
 • 2x Switches:
@@ -18,7 +18,7 @@ Because routers block broadcast traffic (such as DHCP Discover messages) between
 • 1x Server: Configured with a Static IP inside the IT Department and running the DHCP Service with two separate IP address pools.
 • 7x End Devices (PCs): Configured to obtain IP addresses automatically via DHCP.
 
-🌐 IP Addressing & Department Subnet Plan
+## 🌐 IP Addressing & Department Subnet Plan
 
 
 Department / Device	Router Interface / Role	IP Address / Subnet	Default Gateway
@@ -33,9 +33,9 @@ IT Department (3 PCs)
 HR Department (4 PCs)
 	DHCP Clients (Relayed)	192.168.20.10 - 192.168.20.254	192.168.20.1
 
-(Note: Verify your DHCP Server's exact static IP—if you set it to something other than 192.168.10.2, update that number in the table and ip helper-address command below.)
 
-⚙️ Key Configurations
+
+## ⚙️ Key Configurations
 
 
 1. Router Interface & DHCP Relay (ip helper-address) Configuration
@@ -72,12 +72,12 @@ Use code with caution.
 	• IT_Pool: Default Gateway 192.168.10.1, Start IP 192.168.10.10, Subnet Mask 255.255.255.0.
 	• HR_Pool: Default Gateway 192.168.20.1, Start IP 192.168.20.10, Subnet Mask 255.255.255.0.
 
-✅ Verification & Testing
+## ✅ Verification & Testing
 
 1. Dynamic IP Assignment: Verified that all 3 PCs in the IT Department automatically received IPs from the 192.168.10.0/24 pool and all 4 PCs in the HR Department received IPs from the 192.168.20.0/24 pool.
 2. Cross-Department Connectivity: Tested end-to-end communication between IT PCs and HR PCs across the router using the ping command.
 
-🚀 How to Run This Project
+## 🚀 How to Run This Project
 
 1. Download multi-department-dhcp-network.pkt from this repository.
 2. Open it using Cisco Packet Tracer (Version 8.x or higher recommended).
