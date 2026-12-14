@@ -9,7 +9,7 @@ Because routers block broadcast traffic (such as DHCP Discover messages) between
 # 🖼️ Network Topology
 ![Network Topology](Network%20Topology.png)
 
-🛠️ Network Architecture & Devices
+ ## 🛠️ Network Architecture & Devices
 
 • 1x Router: Interconnects the IT (192.168.10.0/24) and HR (192.168.20.0/24) department networks, acts as the default gateway for both subnets, and serves as a DHCP relay agent.
 • 2x Switches:
