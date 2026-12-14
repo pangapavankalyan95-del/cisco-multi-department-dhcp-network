@@ -6,7 +6,7 @@
 This project simulates a dual-department enterprise network (IT Department and HR Department) using Cisco Packet Tracer. A centralized DHCP Server located in the IT Department dynamically assigns IPv4 addresses to client workstations across both networks.
 Because routers block broadcast traffic (such as DHCP Discover messages) between separate networks by default, an ip helper-address (DHCP Relay Agent) is configured on the router interface serving the HR Department to forward DHCP requests to the centralized server.
 
-#🖼️ Network Topology
+# 🖼️ Network Topology
 ![Network Topology](Network%20Topology.png)
 
 🛠️ Network Architecture & Devices
